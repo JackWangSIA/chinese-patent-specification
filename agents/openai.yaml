@@ -1,0 +1,6 @@
+interface:
+  display_name: "中文专利说明书skill"
+  short_description: "从基本技术想法撰写中文专利说明书与附图，严格统一名称并按指定范本生成两个 Word 文件"
+  default_prompt: "请使用 $chinese-patent-specification，根据我的基本想法按内置范本生成说明书.docx和说明书附图.docx，统一名称并保证表达清晰。"
+policy:
+  allow_implicit_invocation: true
